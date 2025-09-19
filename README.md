@@ -38,7 +38,7 @@ Este projeto é útil para:
    python CODIGO.py
    ```
 
-3. **Interação com o gráfico**
+3. **Interação com o gráfico:**
    * Use o **slider “Preço”** para alterar o preço do produto.
    * Use o **slider “Custo Unitário”** para alterar o custo de produção ou aquisição.
    * Use o **slider “Crescimento (%)”** para definir a taxa de crescimento anual das vendas.
@@ -53,6 +53,7 @@ Este projeto é útil para:
 
 ## CREDITOS:
 - [PROJETO CRIADO PELO VILHALVA](https://github.com/VILHALVA)
+
 
 
 
