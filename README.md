@@ -15,10 +15,10 @@ Este projeto é útil para:
 ## FUNCIONALIDADES:
 * **Sliders interativos** para controlar:
 
-  * Preço do produto
-  * Custo unitário
-  * Crescimento percentual das vendas por ano
-  * Número de anos projetados
+  * Preço do produto;
+  * Custo unitário;
+  * Crescimento percentual das vendas por ano;
+  * Número de anos projetados;
 * O gráfico **atualiza em tempo real**, mostrando lucro estimado para cada ano.
 * Valores numéricos de lucro são exibidos acima de cada ponto do gráfico para facilitar a visualização.
 * Permite análise rápida de diferentes cenários sem precisar reexecutar o programa.
@@ -53,7 +53,6 @@ Este projeto é útil para:
 
 ## CREDITOS:
 - [PROJETO CRIADO PELO VILHALVA](https://github.com/VILHALVA)
-
 
 
 
